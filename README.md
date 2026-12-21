@@ -63,3 +63,7 @@ orca plugin test . --json
 ```
 
 在 Windows PowerShell 中将上述命令的 `orca` 换为 `orca.exe`。
+
+## 许可证
+
+本项目采用 [MIT 许可证](LICENSE)。
