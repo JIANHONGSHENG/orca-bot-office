@@ -1,0 +1,21 @@
+{
+  "manifestVersion": 2,
+  "id": "bot-team-dashboard",
+  "name": "Bot 团队看板",
+  "version": "0.2.1",
+  "description": "把 Orca 中已有的 Bot 加入团队看板，查看当前任务与空闲状态。",
+  "engines": { "orca": ">=1.4.311" },
+  "execution": "trusted-worker",
+  "pluginApi": 1,
+  "main": "src/worker.mjs",
+  "capabilities": [{ "kind": "storage:own" }],
+  "contributes": {
+    "panels": [{
+      "id": "team",
+      "title": "Bot 团队看板",
+      "icon": "bot",
+      "entry": "src/panel.html",
+      "ui": "html"
+    }]
+  }
+}

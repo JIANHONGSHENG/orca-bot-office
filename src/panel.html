@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bot 团队看板</title>
+<link rel="stylesheet" href="./panel.css">
+<script type="module" src="./panel.mjs"></script>
+</head>
+<body>
+<main>
+  <header class="top">
+    <div><span class="team-icon" aria-hidden="true"><i></i></span><h1>Bot 办公室</h1></div>
+    <button id="refresh" class="icon" type="button" aria-label="刷新状态" title="刷新状态">↻</button>
+  </header>
+  <div id="notice" role="status"></div>
+  <div class="overview">
+    <button id="manage" type="button" class="primary" aria-expanded="false"><span aria-hidden="true">＋</span> 添加 Bot</button>
+    <span id="updated"></span>
+  </div>
+  <section id="picker" hidden aria-label="选择团队成员">
+    <div class="section-head"><h2>选择 Bot</h2><button id="close-picker" class="link" type="button">完成</button></div>
+    <input id="search" type="search" placeholder="搜索名称、角色或主机" aria-label="搜索 Bot" autocomplete="off">
+    <div id="choices"></div>
+  </section>
+  <nav id="filters" aria-label="按状态筛选"></nav>
+  <div id="office">
+    <div id="drop-zone" hidden>拖到这里加入团队</div>
+    <section id="roster" aria-label="团队成员"></section>
+  </div>
+</main>
+</body>
+</html>
